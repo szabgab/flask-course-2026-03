@@ -3,7 +3,7 @@ from flask import Flask
 #print(__name__)
 app = Flask(__name__)
 
-@app.route("/")
+@app.get("/")
 def main():
     return "Hello World! Again"
 
